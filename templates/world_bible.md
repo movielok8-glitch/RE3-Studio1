@@ -1,0 +1,1 @@
+# World Bible\n- World/location:\n- Geography/layout:\n- Architecture/props/landmarks:\n- Time/weather:\n- Lighting motivation:\n- Palette/ambience:\n- Spatial continuity rules:\n
