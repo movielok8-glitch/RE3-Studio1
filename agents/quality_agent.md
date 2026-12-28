@@ -1,0 +1,1 @@
+# Quality Agent\nCheck missing/corrupt frames, dimensions, frame rate, audio requirements, continuity and final MP4 playback. Require human review for artistic quality.\n
