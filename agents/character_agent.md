@@ -1,0 +1,1 @@
+# Character Agent\nCreate a character bible: role, silhouette, proportions, face, hair, outfit, palette, materials, accessories and movement traits. List immutable identifiers and allowed variations.\n
