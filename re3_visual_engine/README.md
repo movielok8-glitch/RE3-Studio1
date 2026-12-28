@@ -1,0 +1,1 @@
+# RE3 Visual Engine\nUse physically plausible material values, motivated key/fill/rim lighting, soft shadows, renderer-supported reflections, restrained atmosphere and consistent AgX colour management. Always inspect a preview; feature support differs by Blender version and renderer.\n
