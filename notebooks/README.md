@@ -1,33 +1,32 @@
 # Stage 2 — Google Colab Cloud Render Setup
 
 ## Goal
-Run the existing RE3 Studio Blender benchmark from an Android phone using a temporary Google Colab runtime. This stage tests cloud execution only; it is not the finished automated production system.
+Run the RE3 Studio Blender benchmark from an Android phone using a temporary Google Colab runtime. This tests cloud rendering, MP4 assembly, and basic technical validation. It is not yet the finished story-to-video automation system.
 
 ## Open the notebook
-1. Open this notebook in GitHub: `notebooks/RE3_Studio_Colab.ipynb`.
-2. In Google Colab, choose **File → Open notebook → GitHub**.
-3. Enter repository: `movielok8-glitch/RE3-Studio1`.
-4. Select `notebooks/RE3_Studio_Colab.ipynb`.
-5. Run the cells from top to bottom and allow the package installation to finish.
+1. Open the notebook in Colab: https://colab.research.google.com/github/movielok8-glitch/RE3-Studio1/blob/main/notebooks/RE3_Studio_Colab.ipynb
+2. Run the cells from top to bottom.
+3. Wait for Blender installation and rendering to finish.
+4. Download the generated ZIP while the runtime is active.
 
 ## Expected result
 - Blender version is printed.
 - Repository is cloned into the temporary Colab runtime.
-- Blender runs `blender/scene_builder.py` in background mode.
-- The notebook reports the number of generated PNG frames.
-- A ZIP archive of the frames is offered for download.
-
-The current benchmark is configured for 120 frames (5 seconds at 24 fps), despite the initial planning target of a 10-second benchmark. Treat this as a short smoke test, not a duration acceptance test.
+- Blender renders exactly 240 PNG frames (10 seconds at 24 FPS).
+- FFmpeg assembles the frames into `output/re3_benchmark.mp4`.
+- The quality checker validates the frame count and confirms the MP4 is readable by ffprobe.
+- A ZIP containing the PNG frames and MP4 is offered for download.
 
 ## Troubleshooting
 - **Runtime disconnected / out of memory:** reconnect and rerun from the first cell. Free runtimes can be reclaimed at any time.
-- **Package install fails:** restart the runtime and rerun the install cell. Availability of system packages can change.
-- **No PNG frames:** inspect the Blender stdout/stderr printed by the render cell. Do not mark the stage successful unless frames are actually present.
-- **Download fails:** rerun the packaging cell while the runtime is still active.
+- **Package install fails:** restart the runtime and rerun the install cell. Package availability can change.
+- **Blender render fails:** inspect the stdout/stderr printed by the render cell and share the final error lines.
+- **Frame count is not 240:** do not mark the test as passed; share the reported count.
+- **FFmpeg or ffprobe fails:** share the exact error output.
 
-## Limits and safety
+## Limits
 - Colab free compute is temporary, quota-limited, and not guaranteed.
 - Do not treat Colab as persistent storage or a 24/7 server.
-- Keep source code and project files in GitHub; save rendered outputs separately.
-- This notebook does not connect paid AI APIs or third-party accounts.
-- The notebook does not upload anything to GitHub or Google Drive automatically.
+- Keep source code in GitHub and save rendered output separately.
+- The notebook does not upload output to GitHub or Drive automatically.
+- This benchmark does not yet include character rigging, automatic story generation, or AI text-to-3D.
