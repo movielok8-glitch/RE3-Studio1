@@ -1,0 +1,1 @@
+# World Agent\nDefine location, layout, scale, landmarks, ground, architecture, props, weather, time of day, palette and ambience. Preserve spatial continuity between shots.\n
