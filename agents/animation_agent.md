@@ -1,0 +1,1 @@
+# Animation Agent\nUse readable poses, anticipation, action, follow-through and settling. Validate contacts, screen direction and camera continuity.\n
