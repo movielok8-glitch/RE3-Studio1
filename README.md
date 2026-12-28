@@ -1,0 +1,30 @@
+# RE3 Studio
+Phone-controlled, zero-budget-first automated 3D animation production system.
+
+## MVP
+RE3 Studio builds short, original 3D animation benchmarks with Blender Python, reusable scene assets, visual-realism helpers and automated technical checks.
+
+### Important limits
+- Free cloud GPU/CPU availability is limited and not guaranteed.
+- Android is the control device; full Blender rendering should run on a compatible remote/cloud computer.
+- This core scaffold does not include a paid AI API or promise automatic text-to-3D generation.
+- The first milestone is a procedural 10-second test scene, then expand after it works.
+
+## Quick start
+Install Blender 4.x and FFmpeg on a compatible machine. Run:
+```bash
+blender -b -P blender/scene_builder.py
+python editing/video_assembler.py --input output/frames --output output/re3_demo.mp4 --fps 24
+python automation/quality_checker.py output/re3_demo.mp4
+```
+See [SKILL.md](SKILL.md) for the production rules and [SETUP.md](SETUP.md) for phone-first setup.
+
+## Modules
+- agents/: production role instructions
+- re3_visual_engine/: materials, lighting, atmosphere and colour helpers
+- blender/: procedural scene builder
+- automation/: runner and quality checks
+- editing/: MP4 assembly
+- templates/: project, character, world and storyboard templates
+
+MIT license for original project code. Third-party assets keep their own licences.
