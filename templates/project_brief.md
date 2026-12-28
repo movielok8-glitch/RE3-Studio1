@@ -1,0 +1,1 @@
+# Project Brief\n- Title:\n- Audience:\n- Premise:\n- Tone:\n- Duration:\n- Aspect ratio:\n- Characters:\n- World:\n- Required actions:\n- Narration/audio:\n- References and what not to copy:\n
