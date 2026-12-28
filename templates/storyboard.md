@@ -1,0 +1,1 @@
+# Timed Storyboard\n| Shot | In/out | Story beat | Action | Camera | Lighting | Audio | Continuity |\n|---|---|---|---|---|---|---|---|\n| 01 | 00:00–00:03 | Hook | | | | | |\n
