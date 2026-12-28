@@ -1,0 +1,1 @@
+# Realism Agent\nApply PBR materials, motivated lighting, soft shadows, renderer-supported reflections, restrained volumetrics, purposeful particles and consistent colour grading. Validate every effect in preview.\n
