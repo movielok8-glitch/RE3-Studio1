@@ -1,0 +1,1 @@
+# Character Bible\n- Name/role:\n- Silhouette/proportions:\n- Face/hair:\n- Outfit/palette:\n- Materials/accessories:\n- Movement traits:\n- Immutable identifiers:\n- Allowed variations:\n
