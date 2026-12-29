@@ -10,6 +10,11 @@ RE3 Studio builds short, original 3D animation benchmarks with Blender Python, r
 - This core scaffold does not include a paid AI API or promise automatic text-to-3D generation.
 - The first milestone is a procedural 10-second test scene, then expand after it works.
 
+## One-command Colab pipeline
+Open the [RE3 Studio Colab notebook](https://colab.research.google.com/github/movielok8-glitch/RE3-Studio1/blob/main/notebooks/RE3_Studio_Colab.ipynb), run the cells from top to bottom, and change the `TOPIC` value in the master-run cell. The pipeline creates a preview MP4, a technical report and a ZIP package.
+
+Current limitation: the explainer path renders a simple procedural aircraft-lavatory blockout. The storytelling path currently renders an abstract motion benchmark, not a finished character-led story. Automatic voiceover, full character rigging and photoreal assets are not implemented yet.
+
 ## Quick start
 Install Blender 4.x and FFmpeg on a compatible machine. Run:
 ```bash
