@@ -1,7 +1,7 @@
 {
-  "title": "The Lost Lantern",
-  "premise": "A young traveller finds a lantern that guides them back to a safe village path.",
-  "tone": "Warm, cinematic, hopeful",
+  "title": "Why Airplane Bathrooms Have Ashtrays?",
+  "premise": "An educational 3D explainer showing why some aircraft lavatories include ashtrays even though smoking is prohibited.",
+  "tone": "Curious, clear, cinematic, educational",
   "duration_seconds": 12,
   "fps": 24,
   "resolution": {
@@ -10,17 +10,17 @@
   },
   "characters": [
     {
-      "name": "Mira",
-      "role": "Young traveller",
-      "visual_identity": "Stylized 3D character, teal coat, short dark hair, small brown satchel",
-      "immutable_features": "Teal coat, satchel, hair shape and overall proportions remain unchanged"
+      "name": "Cabin Demonstrator",
+      "role": "Visual guide",
+      "visual_identity": "Stylized realistic adult flight attendant in a neat navy uniform, neutral appearance, simple clean design",
+      "immutable_features": "Navy uniform, short dark hair, consistent proportions and facial design"
     }
   ],
   "world": {
-    "location": "Forest path beside a small village",
-    "layout": "Curving dirt path, two large trees, low wooden fence and distant village lights",
-    "palette": "Deep blue evening, warm amber lantern light, muted green foliage",
-    "continuity_rules": "Lantern stays in Mira's right hand; village lights remain in the distant background"
+    "location": "Modern passenger aircraft lavatory",
+    "layout": "Compact lavatory interior with door, sink, mirror, wall panels and a clearly visible ashtray compartment",
+    "palette": "Cool neutral cabin lighting, soft white surfaces, navy accents and restrained metallic details",
+    "continuity_rules": "Keep the lavatory layout, ashtray position and demonstrator appearance consistent across shots"
   },
   "shots": [
     {
@@ -28,33 +28,33 @@
       "start": 0,
       "end": 4,
       "beat": "Hook",
-      "action": "Mira pauses on the dark path and notices a faint glow near the fence.",
-      "camera": "Medium-wide slow push-in",
-      "lighting": "Cool dusk fill with a faint warm practical glow",
-      "audio": "Soft forest ambience; narration introduces the lost traveller",
-      "continuity": "Mira enters from frame left and faces toward the village"
+      "action": "Establish the aircraft lavatory and reveal the small ashtray compartment near the door.",
+      "camera": "Medium-wide establishing view followed by a gentle push-in toward the compartment",
+      "lighting": "Soft cool overhead cabin lighting with realistic reflections",
+      "audio": "Aircraft cabin ambience; narration asks why an ashtray exists where smoking is prohibited",
+      "continuity": "Keep the ashtray compartment visible on the same section of the door"
     },
     {
       "id": "S02",
       "start": 4,
       "end": 8,
-      "beat": "Discovery",
-      "action": "Mira lifts the lantern and its warm light reveals the path.",
-      "camera": "Close-up on lantern, then gentle tilt to Mira",
-      "lighting": "Warm lantern key light with cool blue ambient fill",
-      "audio": "Gentle chime and narration about finding direction",
-      "continuity": "Lantern remains in Mira's right hand"
+      "beat": "Explanation",
+      "action": "Show a close-up of the ashtray as the guide gestures toward it, explaining that it is a designated place for a cigarette if a passenger violates the no-smoking rule.",
+      "camera": "Macro-style close-up on the ashtray, then a medium insert of the guide",
+      "lighting": "Soft key light and subtle metallic highlights",
+      "audio": "Narration explains the safety rationale without showing smoking or demonstrating prohibited behaviour",
+      "continuity": "Do not move or redesign the ashtray; maintain the same lavatory layout"
     },
     {
       "id": "S03",
       "start": 8,
       "end": 12,
       "beat": "Payoff",
-      "action": "Mira walks toward the village lights along the revealed path.",
-      "camera": "Rear three-quarter tracking shot",
-      "lighting": "Warm village practicals against the cool evening environment",
-      "audio": "Footsteps, forest ambience and hopeful music cue",
-      "continuity": "Keep the same outfit, path direction and distant village position"
+      "action": "Pull back to show the lavatory door and ashtray together while the guide concludes that the feature is a precaution, not permission to smoke.",
+      "camera": "Slow pull-back to a balanced wide composition",
+      "lighting": "Consistent cool cabin lighting",
+      "audio": "Narration delivers the final clarification over quiet aircraft ambience",
+      "continuity": "Preserve the same door, compartment and guide design"
     }
   ]
 }
