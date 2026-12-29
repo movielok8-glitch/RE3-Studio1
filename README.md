@@ -21,7 +21,7 @@ See [SKILL.md](SKILL.md) for the production rules, [SETUP.md](SETUP.md) for phon
 
 ## Modules
 - agents/: production role instructions
-- automation/blueprint_builder.py: validates project briefs and exports a normalized timed storyboard
+- automation/format_selector.py: selects explainer or storytelling format from a topic using a transparent offline keyword heuristic\n- automation/blueprint_builder.py: validates project briefs and exports a normalized timed storyboard
 - re3_visual_engine/: materials, lighting, atmosphere and colour helpers
 - blender/: procedural scene builder
 - automation/: runner and quality checks
