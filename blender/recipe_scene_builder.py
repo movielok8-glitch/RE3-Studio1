@@ -182,7 +182,10 @@ if camera.animation_data and camera.animation_data.action:
             key.interpolation = "BEZIER"
 
 camera.data.lens = 42
-scene.render.engine = "BLENDER_EEVEE"
+try:
+    scene.render.engine = "BLENDER_EEVEE_NEXT"
+except Exception:
+    scene.render.engine = "BLENDER_EEVEE"
 scene.render.resolution_x = int(recipe["resolution"]["width"])
 scene.render.resolution_y = int(recipe["resolution"]["height"])
 scene.render.resolution_percentage = 50
