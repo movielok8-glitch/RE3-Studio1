@@ -28,11 +28,11 @@ STORY_TERMS = {
 }
 
 def score(topic, terms):
-    normalized = re.sub(r"[^a-z0-9\\s]", " ", topic.lower())
-    normalized = re.sub(r"\\s+", " ", normalized).strip()
+    normalized = re.sub(r"[^a-z0-9\s]", " ", topic.lower())
+    normalized = re.sub(r"\s+", " ", normalized).strip()
     return sum(2 if " " in term and term in normalized else 1
                for term in terms if (term in normalized if " " in term
-                                     else re.search(r"\\b" + re.escape(term) + r"\\b", normalized)))
+                                     else re.search(r"\b" + re.escape(term) + r"\b", normalized)))
 
 def select_format(topic):
     if not isinstance(topic, str) or not topic.strip():
