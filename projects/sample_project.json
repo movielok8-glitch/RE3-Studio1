@@ -1,0 +1,60 @@
+{
+  "title": "The Lost Lantern",
+  "premise": "A young traveller finds a lantern that guides them back to a safe village path.",
+  "tone": "Warm, cinematic, hopeful",
+  "duration_seconds": 12,
+  "fps": 24,
+  "resolution": {
+    "width": 720,
+    "height": 1280
+  },
+  "characters": [
+    {
+      "name": "Mira",
+      "role": "Young traveller",
+      "visual_identity": "Stylized 3D character, teal coat, short dark hair, small brown satchel",
+      "immutable_features": "Teal coat, satchel, hair shape and overall proportions remain unchanged"
+    }
+  ],
+  "world": {
+    "location": "Forest path beside a small village",
+    "layout": "Curving dirt path, two large trees, low wooden fence and distant village lights",
+    "palette": "Deep blue evening, warm amber lantern light, muted green foliage",
+    "continuity_rules": "Lantern stays in Mira's right hand; village lights remain in the distant background"
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 4,
+      "beat": "Hook",
+      "action": "Mira pauses on the dark path and notices a faint glow near the fence.",
+      "camera": "Medium-wide slow push-in",
+      "lighting": "Cool dusk fill with a faint warm practical glow",
+      "audio": "Soft forest ambience; narration introduces the lost traveller",
+      "continuity": "Mira enters from frame left and faces toward the village"
+    },
+    {
+      "id": "S02",
+      "start": 4,
+      "end": 8,
+      "beat": "Discovery",
+      "action": "Mira lifts the lantern and its warm light reveals the path.",
+      "camera": "Close-up on lantern, then gentle tilt to Mira",
+      "lighting": "Warm lantern key light with cool blue ambient fill",
+      "audio": "Gentle chime and narration about finding direction",
+      "continuity": "Lantern remains in Mira's right hand"
+    },
+    {
+      "id": "S03",
+      "start": 8,
+      "end": 12,
+      "beat": "Payoff",
+      "action": "Mira walks toward the village lights along the revealed path.",
+      "camera": "Rear three-quarter tracking shot",
+      "lighting": "Warm village practicals against the cool evening environment",
+      "audio": "Footsteps, forest ambience and hopeful music cue",
+      "continuity": "Keep the same outfit, path direction and distant village position"
+    }
+  ]
+}
