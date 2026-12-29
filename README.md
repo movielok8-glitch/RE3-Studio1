@@ -17,10 +17,11 @@ blender -b -P blender/scene_builder.py
 python editing/video_assembler.py --input output/frames --output output/re3_demo.mp4 --fps 24
 python automation/quality_checker.py output/re3_demo.mp4
 ```
-See [SKILL.md](SKILL.md) for the production rules and [SETUP.md](SETUP.md) for phone-first setup.
+See [SKILL.md](SKILL.md) for the production rules, [SETUP.md](SETUP.md) for phone-first setup, and [Stage 2 Blueprint Engine](docs/STAGE_2_BLUEPRINT_ENGINE.md) for the structured planning workflow.
 
 ## Modules
 - agents/: production role instructions
+- automation/blueprint_builder.py: validates project briefs and exports a normalized timed storyboard
 - re3_visual_engine/: materials, lighting, atmosphere and colour helpers
 - blender/: procedural scene builder
 - automation/: runner and quality checks
