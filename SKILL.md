@@ -3,7 +3,7 @@
 ## Mission
 Create original, coherent, visually polished short 3D animations using a repeatable pipeline. Prioritise story clarity, readable motion, continuity and render reliability over decorative complexity.
 
-## Production order
+## Supported Shorts formats\n\nRE3 supports two original formats and should select one from the topic: (1) 3D explainer for how/why questions, facts, mechanisms and visual demonstrations; (2) 3D storytelling for character-led events, conflicts, twists and payoffs. The initial offline selector is a keyword heuristic, not semantic AI; ambiguous topics should be flagged for review rather than presented as certain. Keep scripts, characters, scenes and assets original; use references only for broad pacing and visual-language inspiration.\n\n## Production order
 1. Interpret the brief: audience, premise, tone, duration, aspect ratio and delivery constraints.
 2. Write an original story with a clear beginning, development and payoff.
 3. Lock character and world bibles before scene production.
